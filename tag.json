@@ -1,6 +1,8 @@
 {
   "repo": "582621604637.dkr.ecr.us-east-2.amazonaws.com/tesis-frontend",
-  "commit": "dd2a13341c32c57275692bc6e43ef446fe4306d2",
-  "tag": "dd2a133",
-  "digest": "sha256:a3d8e0fe7d48181e4b1050a62bc18419e50f37b144d8715cea0da57058d33ecc"
+  "commit": "c54be69c3aa7192e77bc96deaf0302ac09e6df17",
+  "tag": "c54be69",
+  "digest": "sha256:ee01d9463d4e3597de5e92937c1d6dc5067fc478d52ed572e6e078078dc2a7c4",
+  "rama": "release/c0-32",
+  "modelo": "efimero"
 }
